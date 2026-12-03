@@ -75,7 +75,6 @@ export const links = {
 // `short` is the label used on small phones so the pill fits on one line
 export const navItems = [
   { label: "Home", short: "Home", to: "/" },
-  { label: "About Us", short: "About", to: "/#about" },
   { label: "Products", short: "Products", to: "/products" },
   { label: "Our Updates", short: "Updates", to: "/updates" },
   { label: "Contact", short: "Contact", to: "/contact" },
